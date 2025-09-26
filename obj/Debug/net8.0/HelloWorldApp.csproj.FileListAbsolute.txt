@@ -1,0 +1,14 @@
+/home/gagan/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp
+/home/gagan/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.deps.json
+/home/gagan/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.runtimeconfig.json
+/home/gagan/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.dll
+/home/gagan/HelloWorldApp/bin/Debug/net8.0/HelloWorldApp.pdb
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.AssemblyInfoInputs.cache
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.AssemblyInfo.cs
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.csproj.CoreCompileInputs.cache
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.dll
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/refint/HelloWorldApp.dll
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.pdb
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/HelloWorldApp.genruntimeconfig.cache
+/home/gagan/HelloWorldApp/obj/Debug/net8.0/ref/HelloWorldApp.dll
